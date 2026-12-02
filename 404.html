@@ -64,6 +64,11 @@
       var show404 = function () {
         document.title = "404 - NLP4Ed";
         card.classList.add("visible");
+        var gc = document.createElement("script");
+        gc.setAttribute("data-goatcounter", "https://nlp4ed.goatcounter.com/count");
+        gc.async = true;
+        gc.src = "https://gc.zgo.at/count.js";
+        document.body.appendChild(gc);
       };
 
       var path = window.location.pathname;
