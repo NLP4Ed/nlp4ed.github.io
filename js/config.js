@@ -30,7 +30,7 @@ const SITE_CONFIG = {
   // social and outbound urls
   links: {
     resources: "./resources/",
-    joinUs: "https://forms.gle/PF9S8bcZaAtJB3YA8",
+    joinUs: "./join/",
     appointment: "https://calendly.com/yassine_l/nlp4ed",
     contactEmail: "mailto:nlp4ed@gmail.com",
     social: {
