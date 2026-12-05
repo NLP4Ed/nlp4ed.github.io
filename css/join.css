@@ -208,6 +208,10 @@ body.join-page {
   margin-bottom: 1.1rem;
 }
 
+.join-welcome-title + .join-welcome-actions {
+  margin-top: 1.15rem;
+}
+
 .join-welcome-meta {
   display: flex;
   flex-direction: column;
@@ -294,6 +298,24 @@ body.join-page {
   gap: 0.6rem;
 }
 
+.join-q-checklist-title {
+  margin-top: 0.35rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--slate-800);
+}
+
+.join-q-checklist {
+  margin: 0.25rem 0 0;
+  padding-inline-start: 1.15rem;
+  font-size: 0.82rem;
+  color: var(--slate-600);
+  line-height: 1.55;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
 .join-selected-count {
   display: inline-flex;
   align-items: center;
@@ -358,6 +380,28 @@ body.join-page {
   height: 48px;
   overflow-y: hidden;
   overflow-wrap: break-word;
+}
+
+.join-line-textarea-tall {
+  font-size: max(1rem, 1.02rem);
+  line-height: 1.6;
+  height: clamp(160px, 24vh, 220px);
+  min-height: 160px;
+  max-height: 220px;
+  overflow-y: auto;
+  resize: none;
+  padding: 0.85rem 1rem;
+  background-color: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1.5px solid rgba(15, 23, 42, 0.18);
+  border-radius: 6px;
+}
+
+.join-line-textarea-tall:focus {
+  background-color: #ffffff;
+  border-color: var(--slate-950);
+  box-shadow: 0 0 0 1px var(--slate-950);
 }
 
 /* role choice list */

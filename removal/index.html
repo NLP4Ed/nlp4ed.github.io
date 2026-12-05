@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
+  <title>Content Removal Request - NLP4Ed</title>
+  <meta name="description" content="Submit a content or copyright removal request for any dataset, tool, or page hosted on NLP4Ed.">
+  <meta name="author" content="Yassine Lchgary">
+  <meta name="theme-color" content="#f8fafc">
+  <link rel="canonical" href="https://nlp4ed.com/removal/">
+
+  <!-- social metadata -->
+  <meta property="og:title" content="Content Removal Request - NLP4Ed">
+  <meta property="og:description" content="Submit a content or copyright removal request for any dataset, tool, or page hosted on NLP4Ed.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nlp4ed.com/removal/">
+  <meta property="og:site_name" content="NLP4Ed">
+  <meta property="og:image" content="https://nlp4ed.com/img/nlp4ed-og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="NLP4Ed - Natural Language Processing for Education">
+
+  <!-- twitter card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@NLP4Ed">
+  <meta name="twitter:title" content="Content Removal Request - NLP4Ed">
+  <meta name="twitter:description" content="Submit a content or copyright removal request for any dataset, tool, or page hosted on NLP4Ed.">
+  <meta name="twitter:image" content="https://nlp4ed.com/img/nlp4ed-og-image.png">
+
+  <link rel="icon" type="image/svg+xml" href="../img/nlp4ed_logo.svg">
+
+  <!-- google font: ibm plex mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- core design tokens and fullscreen form styles -->
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/join.css">
+
+  <noscript>
+    <style>
+      .join-step[hidden] { display: block !important; opacity: 1 !important; transform: none !important; margin-bottom: 2.5rem; }
+      .join-welcome-actions, .join-action-slot, .join-footer-nav, .join-progress-wrap { display: none !important; }
+    </style>
+  </noscript>
+
+  <!-- structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Content Removal Request - NLP4Ed",
+    "url": "https://nlp4ed.com/removal/",
+    "description": "Submit a content or copyright removal request for any dataset, tool, or page hosted on NLP4Ed.",
+    "isPartOf": {
+      "@id": "https://nlp4ed.com/#website"
+    },
+    "publisher": {
+      "@id": "https://nlp4ed.com/#organization"
+    },
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body class="join-page">
+  <!-- a11y skip link -->
+  <a href="#removal-main" class="skip-link">Skip to main content</a>
+
+  <!-- top progress bar -->
+  <div class="join-progress-wrap" role="progressbar" aria-label="Form progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="removal-progress-bar">
+    <div class="join-progress-fill" id="removal-progress-fill"></div>
+  </div>
+
+  <!-- glyph matrix background host -->
+  <div id="glyph-matrix-bg" class="glyph-matrix-bg" aria-hidden="true"></div>
+
+  <!-- main form stage -->
+  <main id="removal-main" class="join-stage">
+    <form
+      id="removal-form"
+      class="join-form"
+      action="https://docs.google.com/forms/d/e/1FAIpQLScpWFMrasNlf2DCCtpYa3IDqkR8A1I6vgvb2iF9Kx-obeoNrw/formResponse"
+      method="POST"
+      novalidate
+    >
+      <!-- honeypot trap for bots -->
+      <div class="join-honeypot" aria-hidden="true">
+        <label for="removal-website">Website</label>
+        <input type="text" id="removal-website" name="website_url" tabindex="-1" autocomplete="off">
+      </div>
+
+      <!-- step 0: welcome -->
+      <section class="join-step join-step-welcome is-active" data-step="0" aria-labelledby="welcome-heading">
+        <div class="join-welcome-card">
+          <a href="../" class="join-welcome-logo" aria-label="Back to NLP4Ed Home">
+            <img src="../img/nlp4ed_logo.svg" alt="NLP4Ed" width="76" height="56">
+          </a>
+          <h1 id="welcome-heading" class="join-welcome-title">Content Removal Request</h1>
+          <div class="join-welcome-actions">
+            <button type="button" class="join-btn join-btn-primary join-btn-lg" id="removal-start-btn">
+              Start
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- step 1: target content -->
+      <section class="join-step" data-step="1" aria-labelledby="q1-label" hidden>
+        <div class="join-question-header">
+          <span class="join-q-badge" aria-hidden="true">1</span>
+          <div class="join-q-heading">
+            <label for="removal-target" id="q1-label" class="join-q-title">
+              What content are you requesting to be removed?<span class="join-required" aria-hidden="true">*</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="join-body">
+          <div class="join-input-wrap">
+            <input
+              type="text"
+              id="removal-target"
+              name="entry.2075912869"
+              class="join-line-input"
+              placeholder="Type your answer here..."
+              enterkeyhint="next"
+              aria-invalid="false"
+              data-error="q1-error"
+              required
+            >
+          </div>
+
+          <!-- swaps ok button with error pill on invalid submit -->
+          <div class="join-action-slot">
+            <div class="join-error-pill" id="q1-error" hidden>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+              <span>Please specify the content to be removed</span>
+            </div>
+            <button type="button" class="join-btn join-btn-primary" id="q1-ok" data-action="next">
+              OK
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- step 2: removal details -->
+      <section class="join-step" data-step="2" aria-labelledby="q2-label" hidden>
+        <div class="join-question-header">
+          <span class="join-q-badge" aria-hidden="true">2</span>
+          <div class="join-q-heading">
+            <label for="removal-details" id="q2-label" class="join-q-title">
+              Please provide all relevant details regarding your removal request<span class="join-required" aria-hidden="true">*</span>
+            </label>
+            <p class="join-q-checklist-title" id="q2-hint">Please include the following information:</p>
+            <ul class="join-q-checklist" aria-describedby="q2-hint">
+              <li>Your full name and email address.</li>
+              <li>The copyright owner's name and your relationship to them.</li>
+              <li>Your authority to submit this request, if you are not the copyright owner.</li>
+              <li>The title, original source, and URL of the copyrighted work.</li>
+              <li>The name and URL of the dataset containing the material.</li>
+              <li>Specific record IDs, file names, URLs, or other identifiers that will help us locate the material.</li>
+              <li>A description of the copyrighted material and why you believe its inclusion in the dataset is unauthorized.</li>
+              <li>The specific action you are requesting.</li>
+              <li>Any supporting links or evidence.</li>
+              <li>Your full legal name as an electronic signature, confirming that the information provided is accurate and that you are authorized to submit this request.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="join-body">
+          <div class="join-input-wrap">
+            <textarea
+              id="removal-details"
+              name="entry.593028653"
+              class="join-line-textarea join-line-textarea-tall"
+              rows="6"
+              placeholder="Type your answer here..."
+              enterkeyhint="enter"
+              aria-describedby="q2-hint"
+              aria-invalid="false"
+              data-error="q2-error"
+              required
+            ></textarea>
+          </div>
+
+          <div class="join-action-slot">
+            <div class="join-error-pill" id="q2-error" hidden>
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>
+              <span id="q2-error-text">Please provide the relevant details</span>
+            </div>
+            <button type="submit" class="join-btn join-btn-primary join-btn-lg" id="removal-submit-btn">
+              <span class="join-submit-label">Submit</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- no-js fallback submit -->
+      <noscript>
+        <div class="join-body" style="margin-top: 1.5rem;">
+          <button type="submit" class="join-btn join-btn-primary join-btn-lg">Submit</button>
+        </div>
+      </noscript>
+
+      <!-- step 3: confirmation -->
+      <section class="join-step join-step-success" data-step="3" aria-labelledby="success-heading" hidden>
+        <div class="join-success-card">
+          <div class="join-success-icon" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          </div>
+          <h2 id="success-heading" class="join-success-title">
+            Request received
+          </h2>
+          <p class="join-success-desc">
+            We've received your content removal request and will review it promptly. If we need any additional information, we will reach out using the contact details you provided.
+          </p>
+          <div class="join-success-actions">
+            <a href="../resources/" class="join-btn join-btn-primary join-btn-lg">
+              Explore Resources
+            </a>
+            <a href="../" class="join-btn join-btn-outline join-btn-lg">
+              Back to Home
+            </a>
+          </div>
+          <div class="join-success-social">
+            <p class="join-success-social-label">Follow NLP4Ed</p>
+            <div class="social-links" aria-label="NLP4Ed Social Profiles">
+              <a href="https://github.com/NLP4Ed" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+                <svg class="icon icon-filled" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+              </a>
+              <a href="https://huggingface.co/NLP4Ed" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="Hugging Face">
+                <svg class="icon icon-filled" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.025 1.13c-5.77 0-10.449 4.647-10.449 10.378 0 1.112.178 2.181.503 3.185.064-.222.203-.444.416-.577a.96.96 0 0 1 .524-.15c.293 0 .584.124.84.284.278.173.48.408.71.694.226.282.458.611.684.951v-.014c.017-.324.106-.622.264-.874s.403-.487.762-.543c.3-.047.596.06.787.203s.31.313.4.467c.15.257.212.468.233.542.01.026.653 1.552 1.657 2.54.616.605 1.01 1.223 1.082 1.912.055.537-.096 1.059-.38 1.572.637.121 1.294.187 1.967.187.657 0 1.298-.063 1.921-.178-.287-.517-.44-1.041-.384-1.581.07-.69.465-1.307 1.081-1.913 1.004-.987 1.647-2.513 1.657-2.539.021-.074.083-.285.233-.542.09-.154.208-.323.4-.467a1.08 1.08 0 0 1 .787-.203c.359.056.604.29.762.543s.247.55.265.874v.015c.225-.34.457-.67.683-.952.23-.286.432-.52.71-.694.257-.16.547-.284.84-.285a.97.97 0 0 1 .524.151c.228.143.373.388.43.625l.006.04a10.3 10.3 0 0 0 .534-3.273c0-5.731-4.678-10.378-10.449-10.378M8.327 6.583a1.5 1.5 0 0 1 .713.174 1.487 1.487 0 0 1 .617 2.013c-.183.343-.762-.214-1.102-.094-.38.134-.532.914-.917.71a1.487 1.487 0 0 1 .69-2.803m7.486 0a1.487 1.487 0 0 1 .689 2.803c-.385.204-.536-.576-.916-.71-.34-.12-.92.437-1.103.094a1.487 1.487 0 0 1 .617-2.013 1.5 1.5 0 0 1 .713-.174m-10.68 1.55a.96.96 0 1 1 0 1.921.96.96 0 0 1 0-1.92m13.838 0a.96.96 0 1 1 0 1.92.96.96 0 0 1 0-1.92M8.489 11.458c.588.01 1.965 1.157 3.572 1.164 1.607-.007 2.984-1.155 3.572-1.164.196-.003.305.12.305.454 0 .886-.424 2.328-1.563 3.202-.22-.756-1.396-1.366-1.63-1.32q-.011.001-.02.006l-.044.026-.01.008-.03.024q-.018.017-.035.036l-.032.04a1 1 0 0 0-.058.09l-.014.025q-.049.088-.11.19a1 1 0 0 1-.083.116 1.2 1.2 0 0 1-.173.18q-.035.029-.075.058a1.3 1.3 0 0 1-.251-.243 1 1 0 0 1-.076-.107c-.124-.193-.177-.363-.337-.444-.034-.016-.104-.008-.2.022q-.094.03-.216.087-.06.028-.125.063l-.13.074q-.067.04-.136.086a3 3 0 0 0-.135.096 3 3 0 0 0-.26.219 2 2 0 0 0-.12.121 2 2 0 0 0-.106.128l-.002.002a2 2 0 0 0-.09.132l-.001.001a1.2 1.2 0 0 0-.105.212q-.013.036-.024.073c-1.139-.875-1.563-2.317-1.563-3.203 0-.334.109-.457.305-.454m.836 10.354c.824-1.19.766-2.082-.365-3.194-1.13-1.112-1.789-2.738-1.789-2.738s-.246-.945-.806-.858-.97 1.499.202 2.362c1.173.864-.233 1.45-.685.64-.45-.812-1.683-2.896-2.322-3.295s-1.089-.175-.938.647 2.822 2.813 2.562 3.244-1.176-.506-1.176-.506-2.866-2.567-3.49-1.898.473 1.23 2.037 2.16c1.564.932 1.686 1.178 1.464 1.53s-3.675-2.511-4-1.297c-.323 1.214 3.524 1.567 3.287 2.405-.238.839-2.71-1.587-3.216-.642-.506.946 3.49 2.056 3.522 2.064 1.29.33 4.568 1.028 5.713-.624m5.349 0c-.824-1.19-.766-2.082.365-3.194 1.13-1.112 1.789-2.738 1.789-2.738s.246-.945.806-.858.97 1.499-.202 2.362c1.173.864.233 1.45.685.64.451-.812 1.683-2.896 2.322-3.295s1.089-.175.938.647-2.822 2.813-2.562 3.244 1.176-.506 1.176-.506 2.866-2.567 3.49-1.898-.473 1.23-2.037 2.16c-1.564.932-1.686 1.178-1.464 1.53s3.675-2.511 4-1.297c.323 1.214-3.524 1.567-3.287 2.405.238.839 2.71-1.587 3.216-.642.506.946-3.49 2.056-3.522 2.064-1.29.33-4.568 1.028-5.713-.624"/></svg>
+              </a>
+              <a href="https://www.linkedin.com/company/nlp4ed/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+                <svg class="icon icon-filled" viewBox="-1 -1 26 26"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              </a>
+              <a href="https://www.youtube.com/@NLP4Ed" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="YouTube">
+                <svg class="icon icon-filled" viewBox="-1 -1 26 26"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+              </a>
+              <a href="https://x.com/NLP4Ed" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="X (Twitter)">
+                <svg class="icon icon-filled" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </form>
+
+    <!-- live region for a11y status updates -->
+    <div id="removal-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  </main>
+
+  <!-- step navigation controls -->
+  <div class="join-footer-nav" id="removal-footer-nav" hidden>
+    <div class="join-stepper-group" role="group" aria-label="Question navigation">
+      <button type="button" class="join-stepper-btn" id="removal-prev-btn" aria-label="Previous question" title="Previous question">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"></polyline></svg>
+      </button>
+      <button type="button" class="join-stepper-btn" id="removal-next-btn" aria-label="Next question" title="Next question">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- scripts -->
+  <script src="../js/glyph-matrix.js" defer></script>
+  <script src="../js/removal.js" defer></script>
+  <script data-goatcounter="https://nlp4ed.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

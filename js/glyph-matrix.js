@@ -39,7 +39,7 @@
       canvas.height = Math.round(h * dpr);
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-      cols = Math.ceil(w / CELL_SIZE);
+      cols = Math.max(1, Math.floor(w / CELL_SIZE));
       rows = Math.ceil(h / CELL_SIZE);
 
       const total = cols * rows;
@@ -93,14 +93,22 @@
       rafId = requestAnimationFrame(tick);
     }
 
-    window.addEventListener(
-      "resize",
-      () => {
+    if (typeof ResizeObserver !== "undefined") {
+      const ro = new ResizeObserver(() => {
         resize();
         draw();
-      },
-      { passive: true }
-    );
+      });
+      ro.observe(host);
+    } else {
+      window.addEventListener(
+        "resize",
+        () => {
+          resize();
+          draw();
+        },
+        { passive: true }
+      );
+    }
   }
 
   if (document.readyState === "loading") {

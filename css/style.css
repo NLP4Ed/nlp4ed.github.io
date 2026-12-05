@@ -1356,6 +1356,13 @@ svg.icon,
   font-size: 0.78rem;
   font-weight: 500;
   width: fit-content;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+a.country-badge:hover {
+  background-color: var(--slate-800);
+  border-color: var(--slate-700);
+  color: var(--color-white);
 }
 
 .footer-divider {

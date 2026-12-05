@@ -44,6 +44,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://nlp4ed.com/removal/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://nlp4ed.com/SenseCEFR/</loc>
     <lastmod>2026-11-24</lastmod>
     <changefreq>monthly</changefreq>
