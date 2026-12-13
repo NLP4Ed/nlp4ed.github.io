@@ -1242,11 +1242,41 @@ svg.icon,
   line-height: 1.2;
 }
 
+@property --x {
+  syntax: "<percentage>";
+  inherits: true;
+  initial-value: 100%;
+}
+
+@keyframes magic-shine {
+  0% {
+    --x: 100%;
+  }
+  100% {
+    --x: -100%;
+  }
+}
+
 .team-role {
+  display: inline-block;
   font-size: 0.85rem;
   color: var(--slate-600);
   font-weight: 600;
   margin-bottom: 0.5rem;
+  --x: 100%;
+  animation: magic-shine 3s linear infinite;
+  -webkit-mask-image: linear-gradient(
+    -75deg,
+    rgba(0, 0, 0, 1) calc(var(--x) + 20%),
+    rgba(0, 0, 0, 0.2) calc(var(--x) + 30%),
+    rgba(0, 0, 0, 1) calc(var(--x) + 100%)
+  );
+  mask-image: linear-gradient(
+    -75deg,
+    rgba(0, 0, 0, 1) calc(var(--x) + 20%),
+    rgba(0, 0, 0, 0.2) calc(var(--x) + 30%),
+    rgba(0, 0, 0, 1) calc(var(--x) + 100%)
+  );
 }
 
 .team-bio {
